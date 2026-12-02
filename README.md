@@ -8,7 +8,7 @@ Everything is read locally. Nothing is uploaded.
 ## Install
 
 ```bash
-git clone <REPO_URL> ~/.claude/skills/ai-wrapped
+git clone https://github.com/sushant96702/ai-wrapped ~/.claude/skills/ai-wrapped
 ```
 
 Then open Claude Code and type `/ai-wrapped` (or "make my AI wrapped").
